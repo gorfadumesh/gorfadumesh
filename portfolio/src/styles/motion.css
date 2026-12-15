@@ -1,0 +1,28 @@
+/*
+ * Motion is progressive enhancement. Hidden "before" states exist ONLY when JS is running, the visitor has not
+ * asked for reduced motion, and the fail-safe (html.no-anim, set by the inline script if hydration stalls) is off.
+ * Without any of those, everything is visible in its final position.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  html.js:not(.no-anim) .pop { animation: pop 0.8s var(--ease-pop) both; animation-delay: calc(var(--i, 0) * 80ms + 120ms); }
+  @keyframes pop { from { opacity: 0; transform: translateY(0.5em) scale(0.92); } }
+
+  html.js:not(.no-anim) [data-reveal]:not([data-in]) { opacity: 0; transform: translateY(36px) scale(0.98); }
+  html.js:not(.no-anim) [data-reveal] { transition: opacity 0.5s calc(var(--i, 0) * 80ms), transform 0.8s var(--ease-pop) calc(var(--i, 0) * 80ms), box-shadow 0.15s, rotate 0.25s, translate 0.25s; }
+
+  .burst { animation: bob 4s ease-in-out infinite; }
+  .badge svg { animation: spin 22s linear infinite; }
+  @keyframes bob { 50% { translate: 0 -8px; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .mq-track { animation: marquee 38s linear infinite; }
+  .mq:hover .mq-track { animation-play-state: paused; }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+
+  .live { animation: pulse 1.8s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.25; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.001ms !important; animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; }
+}

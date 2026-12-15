@@ -1,0 +1,22 @@
+{
+  "name": "Umesh Gorfad — Agentic Full-Stack Developer",
+  "short_name": "Umesh Gorfad",
+  "description": "Portfolio of Umesh Gorfad, an agentic full-stack developer in Surat, India.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FFF4D6",
+  "theme_color": "#FFD23F",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

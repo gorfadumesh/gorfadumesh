@@ -1,21 +1,34 @@
-import { Model3D } from './canvas/Model3D'
-import { NavBar } from './components/NavBar'
-import { HeroSection } from './sections/HeroSection'
-import { ProjectSection } from './sections/ProjectSection'
-import { FooterSection } from './sections/FooterSection'
-import { BackgroundImages } from './components/BackgroundImages'
+import { useSiteEffects } from './hooks/useSiteEffects.js'
+import { SiteHeader } from './components/SiteHeader.jsx'
+import { SiteFooter } from './components/SiteFooter.jsx'
+import { Hero } from './sections/Hero.jsx'
+import { Proof } from './sections/Proof.jsx'
+import { Experience } from './sections/Experience.jsx'
+import { Work } from './sections/Work.jsx'
+import { Method } from './sections/Method.jsx'
+import { Stack } from './sections/Stack.jsx'
+import { About } from './sections/About.jsx'
+import { Faq } from './sections/Faq.jsx'
+import { Contact } from './sections/Contact.jsx'
 
-function App() {
+export default function App() {
+  useSiteEffects()
   return (
-    <main className="relative">
-      <BackgroundImages />
-      <Model3D />
-      <NavBar />
-      <HeroSection />
-      <ProjectSection />
-      <FooterSection />
-    </main>
+    <>
+      <a className="skip" href="#main">Skip to content</a>
+      <SiteHeader />
+      <main id="main">
+        <Hero />
+        <Proof />
+        <Experience />
+        <Work />
+        <Method />
+        <Stack />
+        <About />
+        <Faq />
+        <Contact />
+      </main>
+      <SiteFooter />
+    </>
   )
 }
-
-export default App
