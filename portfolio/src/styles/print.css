@@ -1,0 +1,11 @@
+@media print {
+  @page { margin: 14mm; }
+  body { background: #fff; font-size: 11pt; }
+  .site-header, .mq, .skip, .burst, .badge, .menu { display: none !important; }
+  .card, .btn, .hl, .sec-head h2 em { box-shadow: none !important; border-width: 1.5px; }
+  .job { position: static; break-inside: avoid; }
+  .met, .pj-card, .step, .sk-card, .faq-item { break-inside: avoid; rotate: none !important; }
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
+  a { text-decoration: none; }
+  .sec { padding-block: 14pt 0; }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<!--
+  Source for public/og.png (1200x630, the link-preview image). Regenerate after changing the headline/figures:
+    npm run og      (needs Google Chrome; see package.json)
+  Fonts load from node_modules, so run `npm install` first.
+-->
+<html lang="en"><head><meta charset="utf-8"><title>og</title>
+<style>
+@font-face{font-family:"Unbounded";src:url("../../node_modules/@fontsource-variable/unbounded/files/unbounded-latin-wght-normal.woff2") format("woff2");font-weight:200 900}
+@font-face{font-family:"Outfit";src:url("../../node_modules/@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2") format("woff2");font-weight:100 900}
+:root{--bg:#fff4d6;--ink:#111;--y:#ffd23f;--p:#ff7ab6;--b:#6b97ff;--g:#4be08a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1200px;height:630px;background:var(--bg) radial-gradient(rgba(17,17,17,.16) 1.4px,transparent 1.6px) 0 0/24px 24px;color:var(--ink);font-family:"Outfit",sans-serif;font-weight:500;position:relative;overflow:hidden}
+.top{position:absolute;left:64px;top:52px;display:flex;align-items:center;gap:18px}
+.logo{font:800 34px/1 "Unbounded";letter-spacing:-.06em;background:var(--y);border:4px solid var(--ink);border-radius:14px;padding:8px 14px;box-shadow:6px 6px 0 var(--ink)}
+.role{font-weight:800;font-size:24px;text-transform:uppercase;letter-spacing:.06em}
+h1{position:absolute;left:64px;top:158px;width:700px;font:800 100px/1.02 "Unbounded";letter-spacing:-.065em}
+.hl{display:inline-block;background:var(--y);border:5px solid var(--ink);border-radius:22px;padding:0 .14em;box-shadow:9px 9px 0 var(--ink);transform:rotate(-2deg);margin-top:8px}
+.sub{position:absolute;left:64px;top:458px;width:640px;font-size:28px;line-height:1.35}
+.foot{position:absolute;left:64px;bottom:44px;display:flex;gap:14px}
+.pill{border:3px solid var(--ink);border-radius:999px;padding:7px 18px;font-weight:800;font-size:20px;background:#fff;box-shadow:3px 3px 0 var(--ink)}
+.pill:nth-child(1){background:var(--g)}.pill:nth-child(2){background:var(--p)}
+.card{position:absolute;right:64px;top:70px;width:340px;transform:rotate(3deg);background:var(--b);border:5px solid var(--ink);border-radius:30px;padding:14px;box-shadow:12px 12px 0 var(--ink)}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border:4px solid var(--ink);border-radius:18px;display:block}
+.st{position:absolute;padding:9px 18px;border:4px solid var(--ink);border-radius:14px;font-weight:800;font-size:22px;box-shadow:4px 4px 0 var(--ink)}
+.s1{background:var(--y);right:350px;top:56px;transform:rotate(-8deg)}.s2{background:var(--p);right:36px;bottom:122px;transform:rotate(6deg)}
+</style></head>
+<body>
+<div class="top"><span class="logo">UG.dev</span><span class="role">Agentic Full-Stack Developer</span></div>
+<h1>I build products that <span class="hl">matter</span>.</h1>
+<p class="sub">Commerce grad turned developer. I don’t just write code — I understand the business it serves.</p>
+<div class="foot"><span class="pill">umeshgorfad.netlify.app</span><span class="pill">Surat, India</span><span class="pill">React · NestJS · Claude Code</span></div>
+<div class="card"><img src="../../public/umesh-gorfad-agentic-full-stack-developer-surat-800.jpg" alt=""></div>
+<span class="st s1">React</span><span class="st s2">Claude Code</span>
+</body></html>

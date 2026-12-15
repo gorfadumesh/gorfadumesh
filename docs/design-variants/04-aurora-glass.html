@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umesh Gorfad — Aurora Glass</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#04060a">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}*{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+img,svg,canvas{display:block;max-width:100%}a{color:inherit}ul,ol{list-style:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+:root{--bg:#04060a;--tx:#e8f0f2;--mut:#8b9aa3;--mint:#3ef2c1;--sky:#4cc9f0;--amb:#ffd166;--glass:rgba(255,255,255,.045);--bd:rgba(255,255,255,.10)}
+body{background:var(--bg);color:var(--tx);font:400 16px/1.65 'Bricolage Grotesque',system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.aur{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.aur i{position:absolute;border-radius:50%;filter:blur(90px);mix-blend-mode:screen;opacity:.55;will-change:transform}
+.aur i:nth-child(1){width:62vmax;height:62vmax;left:-18vmax;top:-22vmax;background:radial-gradient(circle,#0fb89a,transparent 65%);animation:d1 22s ease-in-out infinite alternate}
+.aur i:nth-child(2){width:54vmax;height:54vmax;right:-20vmax;top:6vmax;background:radial-gradient(circle,#1b7fb8,transparent 65%);animation:d2 26s ease-in-out infinite alternate}
+.aur i:nth-child(3){width:44vmax;height:44vmax;left:24vmax;bottom:-26vmax;background:radial-gradient(circle,#c88a1c,transparent 65%);opacity:.32;animation:d3 30s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(14vmax,10vmax) scale(1.12)}}@keyframes d2{to{transform:translate(-12vmax,14vmax) scale(.9)}}@keyframes d3{to{transform:translate(-16vmax,-8vmax) scale(1.2)}}
+.grn{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.nav{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:60;display:flex;gap:2px;padding:5px;border-radius:999px;background:rgba(10,14,18,.55);backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--bd)}
+.nav a{padding:9px 16px;border-radius:999px;font:500 14px 'Bricolage Grotesque';text-decoration:none;color:var(--mut);transition:.3s}.nav a:hover,.nav a.on{color:#04060a;background:var(--mint)}
+main{position:relative;z-index:2}.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;padding-top:110px;padding-bottom:70px}
+.kick{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--glass);font:500 13px 'DM Mono',monospace;color:var(--mint);backdrop-filter:blur(8px)}.kick i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 14px var(--mint);animation:pl 2s infinite}@keyframes pl{50%{opacity:.35}}
+h1{font:800 clamp(52px,9.2vw,138px)/.88 'Bricolage Grotesque';letter-spacing:-.055em;margin:22px 0 22px;font-stretch:90%}
+h1 span{display:block;background:linear-gradient(95deg,#fff 10%,var(--mint) 55%,var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:180% 100%;animation:gs 8s ease-in-out infinite alternate}h1 span:nth-child(2){animation-delay:-2s}@keyframes gs{to{background-position:100% 0}}
+.lead{font-size:clamp(17px,1.6vw,21px);color:#b9c7cd;max-width:46ch}.lead b{color:#fff;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{position:relative;display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font:600 15px 'Bricolage Grotesque';text-decoration:none;transition:.35s;overflow:hidden}
+.btn.p{background:var(--mint);color:#03130e;box-shadow:0 0 0 0 rgba(62,242,193,.5)}.btn.p:hover{transform:translateY(-3px);box-shadow:0 14px 40px -8px rgba(62,242,193,.65)}.btn.g{border:1px solid var(--bd);background:var(--glass);backdrop-filter:blur(8px)}.btn.g:hover{border-color:var(--mint);color:var(--mint)}
+.orb{position:relative;aspect-ratio:1;max-width:460px;margin-left:auto;width:100%}
+.orb .ph{position:absolute;inset:14%;border-radius:50%;overflow:hidden;border:1px solid var(--bd);box-shadow:0 0 90px -10px rgba(62,242,193,.45),inset 0 0 40px rgba(0,0,0,.4)}.orb img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:saturate(.9) contrast(1.05)}
+.ring{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(255,255,255,.16);animation:rot 40s linear infinite}.ring.r2{inset:7%;animation-duration:60s;animation-direction:reverse;border-color:rgba(62,242,193,.22)}@keyframes rot{to{transform:rotate(360deg)}}
+.ring b{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);padding:6px 12px;border-radius:999px;background:rgba(8,12,16,.8);border:1px solid var(--bd);font:500 12px 'DM Mono';color:var(--tx);white-space:nowrap;backdrop-filter:blur(8px)}
+.ring b:nth-child(2){left:100%;top:50%}.ring b:nth-child(3){left:50%;top:100%}.ring b:nth-child(4){left:0;top:50%}
+.ring b span{display:inline-block;animation:rot 40s linear infinite reverse}.ring.r2 b span{animation-duration:60s;animation-direction:normal}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--bd);border-radius:24px;background:var(--glass);backdrop-filter:blur(14px);overflow:hidden}
+.stats div{padding:28px 26px;border-right:1px solid var(--bd)}.stats div:last-child{border:0}.stats b{display:block;font:800 clamp(38px,5vw,66px)/1 'Bricolage Grotesque';letter-spacing:-.045em;background:linear-gradient(180deg,#fff,var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}.stats span{font:500 12px 'DM Mono';color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+section.s{padding:clamp(80px,11vw,150px) 0 0}.eyebrow{font:500 13px 'DM Mono';color:var(--mint);letter-spacing:.14em;text-transform:uppercase}h2{font:800 clamp(34px,5.2vw,72px)/.98 'Bricolage Grotesque';letter-spacing:-.045em;margin:10px 0 40px;max-width:16ch}
+.tl{position:relative;padding-left:46px}.tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--mint),var(--sky) 60%,transparent);transform-origin:top;transform:scaleY(var(--p,0));filter:drop-shadow(0 0 6px var(--mint))}
+.tl::after{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--bd);z-index:-1}
+.job{position:relative;margin-bottom:22px}.job::before{content:"";position:absolute;left:-42px;top:34px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--mint);box-shadow:0 0 0 5px rgba(62,242,193,.12),0 0 20px var(--mint)}
+.card{position:relative;border-radius:22px;background:var(--glass);border:1px solid var(--bd);backdrop-filter:blur(14px);padding:clamp(22px,2.4vw,34px);transition:transform .5s cubic-bezier(.22,1,.36,1);--mx:50%;--my:50%;transform-style:preserve-3d}
+.card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:radial-gradient(360px circle at var(--mx) var(--my),var(--mint),transparent 55%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .3s;pointer-events:none}.card:hover::before{opacity:1}
+.job .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline}.job h3{font:700 clamp(21px,2.3vw,30px)/1.1 'Bricolage Grotesque';letter-spacing:-.03em}.job h3 small{color:var(--mut);font-weight:400}.job .dt{font:500 13px 'DM Mono';color:var(--mut)}
+.job .imp{display:inline-flex;gap:10px;align-items:baseline;margin:14px 0 6px;padding:8px 14px;border-radius:14px;background:rgba(62,242,193,.09);border:1px solid rgba(62,242,193,.25)}.job .imp b{font:800 24px 'Bricolage Grotesque';color:var(--mint);letter-spacing:-.03em}.job .imp span{font-size:13px;color:#b9c7cd}
+.job li{padding:5px 0 5px 20px;position:relative;color:#c4d1d6;font-size:15px}.job li::before{content:"›";position:absolute;left:0;color:var(--mint)}
+.tgs{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.tgs span{padding:5px 11px;border-radius:999px;border:1px solid var(--bd);font:500 12px 'DM Mono';color:#cfdade}
+.pj{display:grid;grid-template-columns:1fr 1fr;gap:18px}.pj .card{display:flex;flex-direction:column;gap:10px;min-height:310px;text-decoration:none}
+.pj .fg{font:800 clamp(46px,5.6vw,80px)/1 'Bricolage Grotesque';letter-spacing:-.05em;background:linear-gradient(120deg,var(--mint),var(--sky),var(--amb));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;transition:background-position 1s}.pj .card:hover .fg{background-position:100% 0}.pj .cp{font:500 12px 'DM Mono';color:var(--mut);margin-top:-8px}
+.pj h3{font:700 22px/1.15 'Bricolage Grotesque';letter-spacing:-.025em;margin-top:auto}.pj p{color:#aebcc2;font-size:15px}.pj .ty{font:500 12px 'DM Mono';color:var(--mint);text-transform:uppercase;letter-spacing:.1em}
+.mq{overflow:hidden;margin:14px -24px 0;mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}.mq div{display:flex;gap:12px;width:max-content;animation:mqa 50s linear infinite}.mq.rev div{animation-direction:reverse;animation-duration:64s}.mq span{padding:12px 22px;border-radius:16px;border:1px solid var(--bd);background:var(--glass);font:600 17px 'Bricolage Grotesque';white-space:nowrap}@keyframes mqa{to{transform:translateX(-50%)}}.mq+.mq{margin-top:12px}
+.ab{display:grid;grid-template-columns:1.3fr 1fr;gap:20px}.ab p{font-size:clamp(17px,1.5vw,20px);color:#cbd7dc}.ab p+p{margin-top:14px;color:var(--mut)}.ab dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--bd);font-size:15px}.ab dt{color:var(--mut)}.ab dd{text-align:right;font-weight:600}
+.end{text-align:center;padding:clamp(100px,14vw,200px) 0 60px}.end h2{margin:0 auto 30px;max-width:14ch;font-size:clamp(44px,8.4vw,128px)}.end .cta{justify-content:center}.end a.em{display:block;margin-top:34px;font:500 18px 'DM Mono';color:var(--mut);text-decoration:none}.end a.em:hover{color:var(--mint)}
+footer{position:relative;z-index:2;border-top:1px solid var(--bd);padding:22px 0 90px;color:var(--mut);font:500 13px 'DM Mono'}
+.js .rv{opacity:0;transform:translateY(34px) scale(.985);filter:blur(6px);transition:opacity .9s cubic-bezier(.22,1,.36,1) calc(var(--i)*90ms),transform .9s cubic-bezier(.22,1,.36,1) calc(var(--i)*90ms),filter .9s calc(var(--i)*90ms)}.js .rv.in{opacity:1;transform:none;filter:none}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:100px}.orb{max-width:340px;margin:10px auto 0}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--bd)}.pj,.ab{grid-template-columns:1fr}.nav a:not(.on):nth-child(n+4){display:none}.tl{padding-left:34px}.job::before{left:-30px}}
+
+</style>
+</head>
+<body>
+
+<div class="aur" aria-hidden="true"><i></i><i></i><i></i></div><div class="grn" aria-hidden="true"></div>
+<nav class="nav" aria-label="Primary"><a href="#top" class="on">Home</a><a href="#exp">Experience</a><a href="#work">Work</a><a href="#stack">Stack</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<main>
+<div class="w hero" id="top"><div><span class="kick"><i></i>Surat, Gujarat, India · open to conversations</span><h1><span>Umesh</span><span>Gorfad</span></h1><p class="lead"><b>Agentic Full-Stack Developer.</b> Commerce grad turned developer. I don't just write code — I understand the business it serves.</p><div class="cta"><a class="btn p" href="mailto:gorfadumesh1213@gmail.com">Say hello ↗</a><a class="btn g" href="../../portfolio/public/Umesh_Gorfad_Resume.pdf">Résumé ↓</a><a class="btn g" href="https://github.com/gorfadumesh" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+<div class="orb"><div class="ring"><b><span>React</span></b><b><span>Claude Code</span></b><b><span>NestJS</span></b><b><span>Stripe</span></b></div><div class="ring r2"><b><span>MCP</span></b><b><span>AWS</span></b><b><span>TypeScript</span></b><b><span>PostgreSQL</span></b></div><div class="ph"><img src="../../portfolio/public/umesh-gorfad-800.jpg" alt="Portrait of Umesh Gorfad" width="800" height="1021"></div></div></div>
+<div class="w"><div class="stats rv"><div><b data-n="80" data-pre="" data-suf="K+">80K+</b><span>Users served</span></div><div><b data-n="40" data-pre="" data-suf="+">40+</b><span>Features shipped</span></div><div><b data-n="73" data-pre="−" data-suf="%">−73%</b><span>Load time reduced</span></div><div><b data-n="5" data-pre="" data-suf="+">5+</b><span>Years experience</span></div></div></div>
+
+<section class="s" id="exp"><div class="w"><div class="eyebrow rv">/ experience</div><h2 class="rv">Four roles. One thread: ship what matters.</h2><div class="tl"><article class="job rv"><div class="card" data-tilt="1"><div class="hd"><h3>Agentic Full-Stack Developer <small>@ UnitPay</small></h3><span class="dt">Mar 2025 — Present</span></div><p style="color:var(--mut);font-size:14px">Monetization engine for AI-native companies</p><div class="imp"><b>2–3×</b><span>faster delivery</span></div><ul><li>Building a complete monetization engine using agentic development workflows with Claude Code CLI</li><li>Architecting full-stack features with spec-driven development and systems-level thinking</li><li>Implementing Stripe Connect payment infrastructure for multi-party billing</li><li>Leveraging MCP Protocol for AI-driven UI engineering and automated testing</li></ul><div class="tgs"><span>React</span><span>TypeScript</span><span>NestJS</span><span>PostgreSQL</span><span>Claude Code</span><span>MCP</span><span>AWS</span></div></div></article><article class="job rv"><div class="card" data-tilt="1"><div class="hd"><h3>React Developer <small>@ xR Studio LLP</small></h3><span class="dt">Jun 2023 — Dec 2024</span></div><div class="imp"><b>−73%</b><span>load time</span></div><ul><li>Architected financial dashboards processing $3M+ in daily transactions with 99.9% uptime</li><li>Built real-time collaboration features serving 50K+ concurrent users using WebSockets</li><li>Reduced application load time by 73% through advanced performance optimization</li><li>Integrated AI capabilities using GPT-4 and Claude APIs with custom ML models</li><li>Mentored 3 junior developers, accelerating team velocity by 40%</li></ul><div class="tgs"><span>React 18</span><span>TypeScript</span><span>Next.js 14</span><span>Redux Toolkit</span><span>WebSockets</span><span>AWS</span></div></div></article><article class="job rv"><div class="card" data-tilt="1"><div class="hd"><h3>React Developer <small>@ Webcubic Technologies</small></h3><span class="dt">Nov 2021 — May 2023</span></div><div class="imp"><b>$2M</b><span>series A, MVP helped secure</span></div><ul><li>Shipped 8 production applications from concept to deployment across multiple domains</li><li>Built MVP for a funded startup in 8 weeks that helped secure $2M Series A funding</li><li>Created enterprise component library reused across 12+ projects, reducing dev time by 35%</li><li>Achieved 95+ Lighthouse scores on all PWA projects; reduced bug reports by 70%</li></ul><div class="tgs"><span>React</span><span>TypeScript</span><span>Redux</span><span>Material-UI</span><span>GraphQL</span><span>Jest</span></div></div></article><article class="job rv"><div class="card" data-tilt="1"><div class="hd"><h3>Frontend Developer <small>@ JarvioT Technologies</small></h3><span class="dt">Oct 2020 — Oct 2021</span></div><p style="color:var(--mut);font-size:14px">Intern → full-time in 5 months</p><div class="imp"><b>5 mo</b><span>intern to full-time</span></div><ul><li>Built 15+ high-converting landing pages performing 12% above industry average</li><li>Developed admin dashboards managing 100K+ records; optimized bundles reducing size by 60%</li><li>Promoted from intern to full-time in 5 months; received &quot;Rising Star&quot; award</li></ul><div class="tgs"><span>React</span><span>JavaScript ES6+</span><span>SASS</span><span>Redux</span><span>REST APIs</span><span>Webpack</span></div></div></article></div></div></section>
+
+<section class="s" id="work"><div class="w"><div class="eyebrow rv">/ selected work</div><h2 class="rv">Products people use every day.</h2><div class="pj"><a class="card rv" href="#work" data-tilt="1"><span class="ty">EdTech · Lead Developer</span><div class="fg">4h+</div><div class="cp">saved by tutors, daily</div><h3>Assessment Automation Platform</h3><p>Automated OMR scanning and real-time grading. Saved tutors 4+ hours daily through intelligent automation.</p><div class="tgs"><span>Next.js</span><span>NestJS</span><span>FastAPI</span><span>MongoDB</span><span>AWS</span></div></a><a class="card rv" href="#work" data-tilt="1"><span class="ty">Fintech · Frontend Developer</span><div class="fg">Live</div><div class="cp">market data feeds</div><h3>Wolfpack — Trading Platform</h3><p>Real-time trading platform with live market data feeds, dynamic charts and lending workflows for Dun &amp; Bradstreet.</p><div class="tgs"><span>React.js</span><span>Redux</span><span>Material-UI</span><span>ApexCharts</span><span>WebSocket</span></div></a><a class="card rv" href="#work" data-tilt="1"><span class="ty">HealthTech · Frontend Developer</span><div class="fg">Sync</div><div class="cp">real-time via Firebase</div><h3>Nilo — Health Gamification</h3><p>Gamified health tracking with real-time Firebase sync and animated dashboards.</p><div class="tgs"><span>React.js</span><span>Tailwind CSS</span><span>Firebase</span><span>Chart.js</span></div></a><a class="card rv" href="#work" data-tilt="1"><span class="ty">Delivery · Frontend Developer</span><div class="fg">2×</div><div class="cp">customer + admin portals</div><h3>MonkeyBox — Meal Delivery</h3><p>School meal delivery platform with a customer portal, admin panel and order management dashboards.</p><div class="tgs"><span>React.js</span><span>Redux</span><span>Material-UI</span><span>REST APIs</span></div></a></div></div></section>
+
+<section class="s" id="stack"><div class="w"><div class="eyebrow rv">/ stack</div><h2 class="rv">Tools of the trade.</h2><div class="mq" aria-label="Skills"><div><span>Claude Code</span><span>Cursor AI</span><span>GitHub Copilot</span><span>MCP Protocol</span><span>GPT-4 API</span><span>React 18</span><span>Next.js 14</span><span>TypeScript</span><span>Redux Toolkit</span><span>Tailwind CSS</span><span>MUI</span><span>Chakra UI</span><span>Node.js</span><span>NestJS</span><span>Express.js</span><span>FastAPI</span><span>Claude Code</span><span>Cursor AI</span><span>GitHub Copilot</span><span>MCP Protocol</span><span>GPT-4 API</span><span>React 18</span><span>Next.js 14</span><span>TypeScript</span><span>Redux Toolkit</span><span>Tailwind CSS</span><span>MUI</span><span>Chakra UI</span><span>Node.js</span><span>NestJS</span><span>Express.js</span><span>FastAPI</span></div></div><div class="mq rev" aria-hidden="true"><div><span>REST APIs</span><span>GraphQL</span><span>WebSockets</span><span>PostgreSQL</span><span>MongoDB</span><span>Firebase</span><span>AWS</span><span>Docker</span><span>Vercel</span><span>CI/CD</span><span>Git</span><span>Jest</span><span>Playwright</span><span>RTL</span><span>Stripe</span><span>Stripe Connect</span><span>REST APIs</span><span>GraphQL</span><span>WebSockets</span><span>PostgreSQL</span><span>MongoDB</span><span>Firebase</span><span>AWS</span><span>Docker</span><span>Vercel</span><span>CI/CD</span><span>Git</span><span>Jest</span><span>Playwright</span><span>RTL</span><span>Stripe</span><span>Stripe Connect</span></div></div></div></section>
+
+<section class="s" id="about"><div class="w"><div class="eyebrow rv">/ about</div><h2 class="rv">A commerce brain in an engineer's workflow.</h2><div class="ab"><div class="card rv"><p>I started in software as a frontend intern at JarvioT in October 2020, straight after a Bachelor of Commerce, and became a full-time developer within five months. Since then I've shipped production apps across fintech, healthtech, edtech and e-commerce for enterprise clients and funded startups, scaling them to 80K+ active users.</p><p>A Commerce background means I read every feature as a business decision: what it costs, what it earns and who it serves. Today I build the monetization engine at UnitPay, using Claude Code, Cursor and MCP to deliver 2-3x faster without giving up spec-driven discipline.</p></div><div class="card rv"><dl><div><dt>Role</dt><dd>Agentic Full-Stack Developer</dd></div><div><dt>Based</dt><dd>Surat, India</dd></div><div><dt>Education</dt><dd>B.Com, BKNMU</dd></div><div><dt>Languages</dt><dd>English, Hindi, Gujarati</dd></div></dl></div></div></div></section>
+
+<section class="w end" id="contact"><h2 class="rv">Let's build something extraordinary.</h2><div class="cta rv"><a class="btn p" href="mailto:gorfadumesh1213@gmail.com">Email me ↗</a><a class="btn g" href="https://www.linkedin.com/in/gorfad-umesh-98711b198/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn g" href="https://github.com/gorfadumesh" target="_blank" rel="noopener">GitHub ↗</a></div><a class="em rv" href="mailto:gorfadumesh1213@gmail.com">gorfadumesh1213@gmail.com</a></section>
+</main>
+<footer><div class="w">© 2026 Umesh Gorfad · Bachelor of Commerce · BKNMU, Junagadh · 2017 — 2020</div></footer>
+<script>
+var U = {
+  reduced: matchMedia('(prefers-reduced-motion: reduce)').matches,
+  $: function (s, r) { return (r || document).querySelector(s) },
+  $$: function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)) },
+  io: function (els, fn, opts) {
+    if (!('IntersectionObserver' in window) || U.reduced) { els.forEach(fn); return }
+    var o = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { fn(e.target); o.unobserve(e.target) } }) }, opts || { threshold: 0.15 })
+    els.forEach(function (e) { o.observe(e) })
+  },
+  count: function (el) {
+    var n = +el.dataset.n, pre = el.dataset.pre || '', suf = el.dataset.suf || ''
+    if (U.reduced) { el.textContent = pre + n + suf; return }
+    var t0 = performance.now(), d = 1500
+    ;(function f(now) { var p = Math.min(1, (now - t0) / d); el.textContent = pre + Math.round(n * (1 - Math.pow(1 - p, 4))) + suf; if (p < 1) requestAnimationFrame(f) })(t0)
+  },
+  reveal: function (sel, thr) {
+    var els = U.$$(sel)
+    els.forEach(function (e, i) { e.style.setProperty('--i', i % 6) })
+    U.io(els, function (e) { e.classList.add('in'); U.$$('[data-n]', e).forEach(U.count); if (e.dataset && e.dataset.n !== undefined) U.count(e) }, { threshold: thr || 0.15 })
+  },
+  progress: function (cb) {
+    var raf = 0
+    function u() { raf = 0; var m = document.documentElement.scrollHeight - innerHeight; cb(m > 0 ? scrollY / m : 0) }
+    addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(u) }, { passive: true }); u()
+  }
+};
+document.documentElement.classList.add('js');
+
+U.reveal('.rv', 0.12)
+U.$$('.card').forEach(function (c) {
+  c.addEventListener('pointermove', function (e) {
+    var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px')
+    if (c.dataset.tilt && !U.reduced) { var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; c.style.transform = 'perspective(900px) rotateX(' + (-y * 5) + 'deg) rotateY(' + (x * 6) + 'deg) translateY(-4px)' }
+  })
+  c.addEventListener('pointerleave', function () { c.style.transform = '' })
+})
+var tl = U.$('.tl')
+U.progress(function () { var r = tl.getBoundingClientRect(), p = (innerHeight * .65 - r.top) / r.height; tl.style.setProperty('--p', Math.max(0, Math.min(1, p))) })
+var links = U.$$('.nav a'), secs = links.map(function (a) { return U.$(a.getAttribute('href')) })
+addEventListener('scroll', function () { var y = scrollY + innerHeight * .4, cur = 0; secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i }); links.forEach(function (a, i) { a.classList.toggle('on', i === cur) }) }, { passive: true })
+</script>
+</body>
+</html>
