@@ -16,7 +16,7 @@ import * as content from '../src/data/content.js'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DIST = path.join(ROOT, 'dist')
-const SITE_URL = (process.env.SITE_URL || (process.env.NETLIFY === 'true' && process.env.URL) || 'https://umeshgorfad.netlify.app').replace(/\/$/, '')
+const SITE_URL = (process.env.SITE_URL || 'https://themindweave.dev').replace(/\/$/, '')
 
 let passed = 0
 const failures = []

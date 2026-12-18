@@ -3,11 +3,11 @@ import { personal } from '../data/content.js'
 /**
  * Site-level SEO constants. Pure ESM: imported by the Vite app AND by the Node build scripts.
  *
- * The canonical origin comes from (in order): SITE_URL env, Netlify's `URL` env (so attaching a custom
- * domain in Netlify updates every canonical/OG/sitemap URL automatically), then the default below.
+ * The canonical origin is the SITE_URL env if set, otherwise the production domain below (deliberately
+ * not Netlify's `URL` env, which can still point at the *.netlify.app address).
  */
 const env = globalThis.process?.env ?? {}
-const origin = env.SITE_URL || (env.NETLIFY === 'true' && env.URL) || 'https://umeshgorfad.netlify.app'
+const origin = env.SITE_URL || 'https://themindweave.dev'
 
 export const SITE = {
   url: origin.replace(/\/$/, ''),
