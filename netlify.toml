@@ -6,3 +6,10 @@
 [build.environment]
   NODE_VERSION = "22"
   NPM_FLAGS = "--legacy-peer-deps"
+
+# Send the old Netlify address to the real domain (keeps search rankings on one URL)
+[[redirects]]
+  from = "https://umeshgorfad.netlify.app/*"
+  to = "https://themindweave.dev/:splat"
+  status = 301
+  force = true
